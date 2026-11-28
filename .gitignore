@@ -1,0 +1,6 @@
+# captures contain the addresses of nearby devices: never commit them
+*.pcap
+*.pcapng
+*.log
+__pycache__/
+build/
