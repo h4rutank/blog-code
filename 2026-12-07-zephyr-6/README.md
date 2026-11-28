@@ -3,6 +3,7 @@
 | ファイル | 内容 |
 |-|-|
 | `adv_blinky/` | 移植元のアプリ（nRF54L15 DK）。接続できない広告を出しながら、`nrfx`のタイマでLEDを点滅する |
+| `adv_blinky_cc2340r53/` | CC2340R53へ移植したアプリ（LP-EM-CC2340R53、ボード`lp_em_cc2340r53/cc2340r53`、TI版Zephyr `v4.4.0-ti-next`のコミット`f88f05f00778`）。LEDの点滅は、`k_timer`とZephyrのGPIO APIに置き換えた |
 | `check_adv_blinky.py` | `adv_blinky`の広告を、nRF Snifferで取り込んで判定する |
 | `diagram/make_arch_svg.py` | 記事のアーキテクチャ図（SVG）を生成する |
 
