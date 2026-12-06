@@ -2,7 +2,7 @@
 
 | ファイル | 内容 |
 |-|-|
-| `adv_blinky/` | 移植元のアプリ（nRF54L15 DK）。接続できない広告を出しながら、`nrfx`のタイマでLEDを点滅する |
+| `adv_blinky/` | 移植元のアプリ（nRF54L15-DK）。接続できない広告を出しながら、`nrfx`のタイマでLEDを点滅する |
 | `adv_blinky_cc2340r53/` | CC2340R53へ移植したアプリ（LP-EM-CC2340R53、ボード`lp_em_cc2340r53/cc2340r53`、TI版Zephyr `v4.4.0-ti-next`のコミット`f88f05f00778`）。LEDの点滅は、`k_timer`とZephyrのGPIO APIに置き換えた |
 
 ## 新規プロジェクトへの追加方法
@@ -37,7 +37,7 @@ VS CodeのWorkbench for Zephyrで**Add Application**を選び、次の内容で�
 git clone https://github.com/h4rutank/blog-code.git C:\blog-code
 ```
 
-移植元（nRF54L15 DK）の場合:
+移植元（nRF54L15-DK）の場合:
 
 ```powershell
 Copy-Item -Recurse -Force C:\blog-code\2026-12-07-zephyr-6\adv_blinky\* C:\zephyr-ws\applications\adv_blinky
@@ -61,7 +61,7 @@ Copy-Item -Recurse -Force C:\blog-code\2026-12-07-zephyr-6\adv_blinky_cc2340r53\
 ### 3. ビルドして書き込む
 Workbenchでアプリをビルドする。コマンドでビルドする場合は、ワークスペースのPython仮想環境を有効にして、次を実行する。
 
-移植元（nRF54L15 DK）:
+移植元（nRF54L15-DK）:
 
 ```powershell
 cd C:\zephyr-ws

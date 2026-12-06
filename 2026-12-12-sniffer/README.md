@@ -2,7 +2,7 @@
 
 | ファイル | 内容 |
 |-|-|
-| `sniffer_adv/` | スニファで観察するアプリ（nRF54L15 DK）。接続できるアドバタイズを100 ms間隔で出し、Battery Serviceを持つ |
+| `sniffer_adv/` | スニファで観察するアプリ（nRF54L15-DK）。接続できるアドバタイズを100 ms間隔で出し、Battery Serviceを持つ |
 
 確認した環境は、Zephyr（Upstream）`v4.4.2`、Zephyr SDK 1.0.1、ボード`nrf54l15dk/nrf54l15/cpuapp`である。
 
